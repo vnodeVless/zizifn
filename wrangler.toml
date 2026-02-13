@@ -1,4 +1,4 @@
-name = "spring"
+name = "edgetunnel"
 main = "index.js"
 compatibility_date = "2025-11-09"
 workers_dev = true
